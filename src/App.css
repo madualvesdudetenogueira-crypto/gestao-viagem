@@ -1,0 +1,123 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f3f0ff;
+  color: #393052;
+}
+
+header {
+  background: linear-gradient(90deg, #7056b8, #5085ce);
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h2 {
+  color: white;
+}
+
+.container, .login {
+  max-width: 1100px;
+  margin: 35px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px #d8d0ef;
+}
+
+.container h1, .container h2, .login h1 {
+  color: #6953ad;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #d5c9f0;
+  border-radius: 8px;
+  background: #faf9ff;
+}
+
+button {
+  padding: 11px 16px;
+  margin: 4px;
+  border: none;
+  border-radius: 8px;
+  background: #7056b8;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #477ac1;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th {
+  background: #7056b8;
+  color: white;
+}
+
+td, th {
+  padding: 12px;
+  border: 1px solid #e5def5;
+  text-align: left;
+}
+
+tr:nth-child(even) {
+  background: #f5f2ff;
+}
+
+.sucesso {
+  color: #16834c;
+  background: #e5f8ed;
+  padding: 10px;
+}
+
+.erro {
+  color: #c52f43;
+  background: #fff0f0;
+  padding: 10px;
+}
+
+.detalhes {
+  margin-top: 25px;
+  padding: 20px;
+  background: #eeeaff;
+  border-radius: 10px;
+}
+
+.login {
+  max-width: 420px;
+}
+
+.login h1 {
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .container {
+    margin: 15px;
+    padding: 15px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
